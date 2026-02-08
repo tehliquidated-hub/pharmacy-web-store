@@ -1,0 +1,30 @@
+# PHP files (not needed for Node.js deployment)
+*.php
+config/
+controllers/
+includes/
+models/
+views/
+database/
+public/css/
+public/js/
+
+# Documentation
+документация/
+*.md
+*.txt
+*.bat
+
+# Local dev files
+.claude/
+.git/
+.vscode/
+.idea/
+
+# Dependencies (Railway installs these)
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build output (Railway builds these)
+frontend/build/

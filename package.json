@@ -1,0 +1,13 @@
+{
+  "name": "pharmacy-web-store",
+  "version": "1.0.0",
+  "description": "Pharmacy Web Store - Full Stack Application",
+  "scripts": {
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && node server.js",
+    "postinstall": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
