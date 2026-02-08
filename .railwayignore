@@ -1,13 +1,13 @@
 # PHP files (not needed for Node.js deployment)
 *.php
-config/
-controllers/
-includes/
-models/
-views/
-database/
-public/css/
-public/js/
+/config/
+/controllers/
+/includes/
+/models/
+/views/
+/database/
+/public/css/
+/public/js/
 
 # Documentation
 документация/
